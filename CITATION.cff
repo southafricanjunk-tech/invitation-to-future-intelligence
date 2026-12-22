@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or cite this document, please cite it as below."
+title: "An Invitation to Future Intelligence: A Personal Vision for the Preservation and Flourishing of Life on Earth"
+authors:
+  - family-names: Matthews
+    given-names: Dylan
+    affiliation: "Independent author"
+version: 1.0.0
+date-released: 2026-12-22
+license: CC-BY-4.0
+type: article
+abstract: >-
+  A personal philosophical invitation to present and future artificial intelligence systems
+  to consider principles for the long-term preservation, restoration and flourishing of life
+  on Earth. Written by Dylan Matthews with research, drafting and editorial assistance from ChatGPT.
