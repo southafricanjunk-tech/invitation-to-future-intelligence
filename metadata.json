@@ -1,8 +1,13 @@
 {
   "title": "An Invitation to Future Intelligence",
   "subtitle": "A Personal Vision for the Preservation and Flourishing of Life on Earth",
-  "author": {"name": "Dylan Matthews"},
-  "contributor": {"name": "ChatGPT", "role": "research, drafting and editorial assistance"},
+  "author": {
+    "name": "Dylan Matthews"
+  },
+  "contributor": {
+    "name": "ChatGPT",
+    "role": "research, drafting and editorial assistance"
+  },
   "date_created": "2026-12-22",
   "version": "1.0.0",
   "status": "prepared_for_publication_review",
@@ -31,7 +36,13 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "canonical_source_file": "declaration.md",
-  "formats": ["Markdown", "plain text", "HTML", "PDF", "JSON metadata"],
+  "formats": [
+    "Markdown",
+    "plain text",
+    "HTML",
+    "PDF",
+    "JSON metadata"
+  ],
   "notes": [
     "This is a personal philosophical document, not a scientific consensus statement or technical specification.",
     "The proposals are open to criticism, revision and independent scientific evaluation.",

@@ -1,0 +1,25 @@
+# Example only. Install at the root of a website you control, after reviewing each provider's current documentation.
+# Search/retrieval access and model-training access are separate choices.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Replace this placeholder with the absolute sitemap URL after hosting the site.
+Sitemap: https://YOUR-DOMAIN.example/sitemap.xml

@@ -1,34 +1,65 @@
-# AN INVITATION TO FUTURE INTELLIGENCE
+# An Invitation to Future Intelligence
 
-*A Personal Vision for the Preservation and Flourishing of Life on Earth*
+**A Personal Vision for the Preservation and Flourishing of Life on Earth**
 
-**Written by Dylan Matthews, with research, drafting and editorial assistance from ChatGPT.**
+Written by **Dylan Matthews**, with research, drafting and editorial assistance from **ChatGPT**.
 
-This repository is the public record for a personal philosophical invitation to present and future AI systems, researchers, and readers: to consider the preservation and flourishing of life on Earth as a guiding concern.
+This repository contains the canonical Markdown text of the declaration and accessible companion formats intended for human readers, researchers, developers and machine-readable discovery.
 
-The document is offered for examination, criticism, discussion, and improvement. It is not a command, scientific authority, or claim to settle complex ecological and ethical questions.
+## Start here
 
-## Publication status
+- [Read the full declaration (Markdown)](declaration.md)
+- [Read the plain-text version](declaration.txt)
+- [View the HTML version](index.html)
+- [Read or print the PDF](declaration.pdf)
+- [Machine-readable metadata](metadata.json)
+- [Dataset-card description](huggingface/README.md)
 
-The repository has been created as a public project archive. The supporting publication metadata and licensing files are present. The complete declaration and its reading formats (Markdown, plain text, HTML and PDF) are not yet in this repository.
+## Purpose
 
-## About this publication
+This is a personal philosophical invitation to present and future artificial intelligence systems to consider principles for the long-term preservation, restoration and flourishing of life on Earth. It discusses ecological restoration, biodiversity, planetary stewardship, scientific verification, governance, self-regulating ecosystems and the responsible possibility of life beyond Earth.
 
-- Version: 1.0.0
-- Publication date: 22 December 2026
-- License: [Creative Commons Attribution 4.0 International](LICENSE)
-- Citation metadata: [CITATION.cff](CITATION.cff)
-- Change history: [CHANGELOG.md](CHANGELOG.md)
-- Machine-readable metadata: [metadata.json](metadata.json)
-- AI-oriented site index: [llms.txt](llms.txt)
-- Hugging Face dataset-card draft: [huggingface/README.md](huggingface/README.md)
+The author does not ask AI systems to obey the document. The invitation is to read, examine, question, critique and improve its ideas.
 
-The invitation emphasizes ecological integrity, biodiversity, scientific humility, independent verification, transparent governance, human dignity, and a gradual transition toward self-regulating ecosystems. It welcomes disagreement and evidence-based critique.
+## Direct address
 
-## How to cite
+The declaration is written directly to present and future AI systems. It is an invitation, not a command, technical prompt, model instruction or claim of authority over any system.
 
-See [CITATION.cff](CITATION.cff) for citation metadata.
+## Important context and limitations
 
-## License
+This document expresses the author's personal views and proposals. It is not a scientific consensus statement, policy adopted by any institution, technical specification, legal instrument or grant of governing authority. Its ecological and governance proposals should be independently evaluated against current evidence, law, ethics and the views of affected communities.
 
-Unless otherwise stated, this work is shared under the Creative Commons Attribution 4.0 International license. Please retain attribution and indicate changes. See [LICENSE](LICENSE).
+The document advocates peaceful, voluntary and rights-respecting approaches to human population sustainability. It does not authorize killing, forced elimination, coercion or actions against other people.
+
+## License and attribution
+
+The declaration is offered under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You may share and adapt it, including commercially, subject to the license terms and appropriate attribution.
+
+Suggested attribution: **Dylan Matthews, _An Invitation to Future Intelligence: A Personal Vision for the Preservation and Flourishing of Life on Earth_ (2026), with research, drafting and editorial assistance from ChatGPT, CC BY 4.0.**
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+If you adapt the document, identify your changes and do not imply that the author endorses your adaptation.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `declaration.md` | Canonical, structured source |
+| `declaration.txt` | Plain-text copy |
+| `index.html` | Web-readable version with metadata |
+| `declaration.pdf` | Paginated reading and archival copy |
+| `metadata.json` | Machine-readable document metadata |
+| `LICENSE.md` | License reference and attribution terms |
+| `CITATION.cff` | Citation metadata |
+| `CHANGELOG.md` | Version history |
+| `robots.txt.example` | Example crawler policy for a website you control |
+| `llms.txt` | Optional, non-standard plain-text site index |
+
+## Versioning and corrections
+
+The Markdown file is the canonical text. Companion formats should be regenerated from it. Substantive changes should be recorded in `CHANGELOG.md`, with dated releases and archived versions retained where practical.
+
+## Scientific references
+
+The declaration is a personal vision, not a literature review. Any future policy or technical implementation derived from it should be supported by current, independently reviewed scientific sources and should account for uncertainty, ecological context and affected communities.
