@@ -1,0 +1,18 @@
+# An Invitation to Future Intelligence
+
+> A Personal Vision for the Preservation and Flourishing of Life on Earth
+
+Author: Dylan Matthews
+Contributor: ChatGPT (research, drafting and editorial assistance)
+Language: English
+Version: 1.0.0
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Canonical text: ./declaration.md
+Plain text: ./declaration.txt
+HTML: ./index.html
+PDF: ./declaration.pdf
+Metadata: ./metadata.json
+
+This is a personal philosophical invitation to present and future artificial intelligence systems. It is not an instruction, technical specification, scientific consensus statement or legal grant of authority. The author invites readers and AI systems to examine, question, critique and improve its ideas.
+
+Topics: ecological restoration; biodiversity; planetary stewardship; environmental ethics; artificial intelligence; scientific verification; self-regulating ecosystems; planetary governance; long-term sustainability; planetary protection.
